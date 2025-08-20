@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn Basic HTML with Me</title>
+  <style>
+    /* Basic Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #4facfe, #00f2fe);
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #333;
+    }
+
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background: #4facfe;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 30px auto;
+    }
+
+    section {
+      margin-bottom: 40px;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    section h2 {
+      color: #4facfe;
+      margin-bottom: 15px;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 5px 10px;
+      border-radius: 5px;
+      display: inline-block;
+      margin: 5px 0;
+      font-family: monospace;
+      color: #c7254e;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+
+    footer p {
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Learn Basic HTML with Me</h1>
+    <p>Your first step into web development</p>
+  </header>
+
+  <nav>
+    <a href="#intro">Introduction</a>
+    <a href="#tags">HTML Tags</a>
+    <a href="#example">Example</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container">
+    <section id="intro">
+      <h2>🌐 Introduction</h2>
+      <p>HTML (HyperText Markup Language) is the standard language used to create websites. With HTML, you can add text, images, links, and structure your webpage.</p>
+    </section>
+
+    <section id="tags">
+      <h2>🏷️ Common HTML Tags</h2>
+      <ul>
+        <li><code>&lt;h1&gt; ... &lt;/h1&gt;</code> → Headings</li>
+        <li><code>&lt;p&gt; ... &lt;/p&gt;</code> → Paragraph</li>
+        <li><code>&lt;a href="url"&gt; ... &lt;/a&gt;</code> → Links</li>
+        <li><code>&lt;img src="image.jpg"&gt;</code> → Images</li>
+        <li><code>&lt;ul&gt; ... &lt;/ul&gt;</code> → Lists</li>
+      </ul>
+    </section>
+
+    <section id="example">
+      <h2>💻 Example</h2>
+      <p>Here’s a simple HTML page structure:</p>
+      <code>
+        &lt;!DOCTYPE html&gt;<br>
+        &lt;html&gt;<br>
+        &nbsp;&lt;head&gt;<br>
+        &nbsp;&nbsp;&lt;title&gt;My First Page&lt;/title&gt;<br>
+        &nbsp;&lt;/head&gt;<br>
+        &nbsp;&lt;body&gt;<br>
+        &nbsp;&nbsp;&lt;h1&gt;Hello World&lt;/h1&gt;<br>
+        &nbsp;&nbsp;&lt;p&gt;This is my first website.&lt;/p&gt;<br>
+        &nbsp;&lt;/body&gt;<br>
+        &lt;/html&gt;
+      </code>
+    </section>
+
+    <section id="contact">
+      <h2>📩 Contact</h2>
+      <p>If you want to learn more, feel free to connect with me.</p>
+      <p>Email: <a href="mailto:youremail@example.com">youremail@example.com</a></p>
+    </section>
+  </div>
+
+  <footer>
+    <p>© 2025 Learn Basic HTML with Me | Designed with 💙</p>
+  </footer>
+</body>
+</html>
